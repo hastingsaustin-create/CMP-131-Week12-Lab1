@@ -5,11 +5,21 @@
 #String_man
 #3 DEC 2026
 start = input("Enter a phrase: ")
+second = (start.strip())
+print("Original text: " , start)
+print("Stripped text: " , second)
 
-print(start.strip())
+print("Length of string is: " , len(second))
+print("First character: " , second[0])
+print("Last character: " , second[-1])
 
-print(start{0})
+print("First five characters: " , second[:6])
+print("Last five characters: " , second[5:])
+print("Characters 2 through 6: " , second[2:7])
 
-print(start{-1})
+third = second
+print("Uppercase: " , third.upper())
+print("Lowercase: " , third.lower())
 
-print(len(start))
+fourth = third
+print(fourth.replace("world", "Python"))
